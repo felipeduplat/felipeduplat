@@ -19,7 +19,7 @@
 
 ### About me
 
-Hi, I'm Felipe 👋 I'm an economist, and what keeps me curious is how public policies actually play out in people's lives: who finds a job after a new rule, who manages to repay a student loan, who has a hospital within reach. I usually start from large administrative records and try to turn them into evidence that policymakers can use. Today I do this at Brazil's Ministry of Health, after a few years at the Institute for Applied Economic Research (Ipea).
+Hi, I'm Felipe 👋 I'm an economist with an MSc in Development Economics from the Federal University of Paraná (PPGDE-UFPR), and I currently work as a data analyst at Brazil's Ministry of Health. I use administrative and sample data to evaluate public policies, mainly in health, labour markets and social insurance.
 
 ### Research
 
