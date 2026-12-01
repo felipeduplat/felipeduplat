@@ -56,9 +56,9 @@ Hi, I'm Felipe 👋 I'm an economist with an MSc in Development Economics from t
 
 ### Toolkit
 
-![Stata](https://img.shields.io/badge/Stata-advanced-1F4E9A?style=flat-square)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Stata](https://img.shields.io/badge/Stata-1F4E9A?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
 ![Apache Arrow](https://img.shields.io/badge/Apache%20Arrow-0F2E4E?style=flat-square)
